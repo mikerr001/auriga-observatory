@@ -1,7 +1,7 @@
 # Auriga Observatory — Regression Testing Protocol
 
 > **Version:** 1.0.0
-> **Status:** Draft — Pending Human Validation Checklist Approval
+> **Status:** Active — v1.0.0 (Human Validation Checklist approved 2026-06-16)
 
 ---
 

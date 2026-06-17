@@ -1,0 +1,1 @@
+- [Auriga Observatory](auriga-observatory.md) — 10-doc reliability repo in docs/observatory/; finalized v1.0.0; always ask clarifying questions before implementing any new Observatory document.

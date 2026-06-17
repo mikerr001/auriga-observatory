@@ -1,8 +1,8 @@
 # Auriga Observatory — Human Validation Checklist
 
 > **Version:** 1.0.0
-> **Status:** AWAITING HUMAN APPROVAL — Do not finalize Observatory until this checklist is signed off.
-> **Instructions:** Review each item. Mark ✅ APPROVED, ❌ REJECTED (with note), or ⚠️ NEEDS REVISION (with detail). Sign off at the bottom.
+> **Status:** APPROVED — 2026-06-16. Observatory finalized at v1.0.0.
+> **Approved by:** Human reviewer (sign-off received 2026-06-16).
 
 ---
 

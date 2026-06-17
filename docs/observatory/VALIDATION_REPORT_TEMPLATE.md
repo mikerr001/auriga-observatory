@@ -1,7 +1,7 @@
 # Auriga Observatory — Validation Report Template
 
 > **Version:** 1.0.0
-> **Status:** Draft — Pending Human Validation Checklist Approval
+> **Status:** Active — v1.0.0 (Human Validation Checklist approved 2026-06-16)
 > **Usage:** Copy this template for every formal validation event. Fill all `[PLACEHOLDER]` fields. Do not delete sections — mark as N/A where genuinely not applicable.
 
 ---
